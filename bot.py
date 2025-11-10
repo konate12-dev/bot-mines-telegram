@@ -1,6 +1,6 @@
 import random
 from telegram import Update
-from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
+from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypest
 
 mise_min = 1000
 mise_max = 10000
@@ -28,7 +28,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
 
 if __name__ == '__main__':
-    TOKEN = '8156814274:AAFZAvhMEiW85nsJ6N4R3YJabgW-64YbP7k'  # Remplace par ton token
+    TOKEN = '8326725210:AAHYdPcAeExAxq5CA-8s3PrF3aDgBiAUYtQ'  # Remplace par ton token
 
     app = ApplicationBuilder().token(TOKEN).build()
     app.add_handler(CommandHandler("start", start))
